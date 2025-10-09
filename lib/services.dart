@@ -3,7 +3,7 @@ import "package:http/http.dart" as http;
 
 Future<String?> Chatbotapi(String usermassage) async {
   final url = Uri.parse(
-    "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=AIzaSyAxBdeZXEZHUHBSI6B3znqSsrR4LqOgbvQ",
+    "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=AIzaSyAxBdeZXEZHUHBSI6B3znqSsrR4LqOgbvQ",
   );
   final headers = {"Content-Type": "application/json"};
   final body = jsonEncode({

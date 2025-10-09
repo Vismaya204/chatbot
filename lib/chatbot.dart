@@ -64,7 +64,7 @@ setState(() {
                 Expanded(
                   child: TextField(controller: box,
                   style: TextStyle(color: Colors.white),
-                    decoration: InputDecoration(hintText: "ask anything...",hintStyle:TextStyle(color: Colors.grey) ,
+                    decoration: InputDecoration(hintText: "ask anything",hintStyle:TextStyle(color: Colors.grey) ,
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(20),
                       ),filled: true,
